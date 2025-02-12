@@ -1,6 +1,6 @@
 // This changes the title of your site
 
-var sitename = "Games"; // Change this to change the name of your website.
+var sitename = "Grim Gravy"; // Change this to change the name of your website.
 var subtext = "A collection of games hosted by harley"; // set the subtext
 
 // more settings in main.css
